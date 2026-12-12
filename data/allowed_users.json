@@ -124,7 +124,8 @@
     "korbreg",
     "qwer_moggnet",
     "gptimg2",
-    "hakerrr67"
+    "hakerrr67",
+    "yuri14886769"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -209,7 +210,8 @@
     5935719886,
     6275553263,
     8230478035,
-    8815913993
+    8815913993,
+    8610821500
   ],
   "allowed_groups": {
     "-1004328649380": {
@@ -1119,6 +1121,14 @@
       "username": "Hakerrr67",
       "name": "LOM|AI",
       "added_at": 1797015741.385531,
+      "added_by": "group_-1004328649380",
+      "role": "user"
+    },
+    "yuri14886769": {
+      "user_id": 8610821500,
+      "username": "Yuri14886769",
+      "name": "Yurus",
+      "added_at": 1797074023.3836308,
       "added_by": "group_-1004328649380",
       "role": "user"
     }
