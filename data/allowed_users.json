@@ -136,7 +136,8 @@
     "platon127",
     "jooorb",
     "yuer24",
-    "mrminecraftking"
+    "mrminecraftking",
+    "jumpooh21k"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -228,7 +229,8 @@
     6442425506,
     8512754514,
     8563305869,
-    8926423387
+    8926423387,
+    1893508237
   ],
   "allowed_groups": {
     "-5444101670": {
@@ -1265,6 +1267,14 @@
       "name": "Rubinchik",
       "added_at": 1797710401.8581495,
       "added_by": "group_-1004328649380",
+      "role": "user"
+    },
+    "jumpooh21k": {
+      "user_id": 1893508237,
+      "username": "Jumpooh21k",
+      "name": "67 JUMPER21K",
+      "added_at": 1797793372.4340959,
+      "added_by": "group_-1003964049478",
       "role": "user"
     }
   },
