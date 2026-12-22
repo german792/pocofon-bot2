@@ -137,7 +137,8 @@
     "jooorb",
     "yuer24",
     "mrminecraftking",
-    "jumpooh21k"
+    "jumpooh21k",
+    "potusheni"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -1275,6 +1276,14 @@
       "name": "67 JUMPER21K",
       "added_at": 1797793372.4340959,
       "added_by": "group_-1003964049478",
+      "role": "user"
+    },
+    "potusheni": {
+      "user_id": 5935719886,
+      "username": "potusheni",
+      "name": "𝕰𝖏 𝕿𝖔𝖑𝖘𝖙𝖎 #HOI4",
+      "added_at": 1797955552.738979,
+      "added_by": "group_-1004328649380",
       "role": "user"
     }
   },
