@@ -138,7 +138,8 @@
     "yuer24",
     "mrminecraftking",
     "jumpooh21k",
-    "potusheni"
+    "potusheni",
+    "yasinsholaviieben"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -1283,6 +1284,14 @@
       "username": "potusheni",
       "name": "𝕰𝖏 𝕿𝖔𝖑𝖘𝖙𝖎 #HOI4",
       "added_at": 1797955552.738979,
+      "added_by": "group_-1004328649380",
+      "role": "user"
+    },
+    "yasinsholaviieben": {
+      "user_id": 8240079379,
+      "username": "yasinsholaviieben",
+      "name": "Какой то даун",
+      "added_at": 1797970476.8889637,
       "added_by": "group_-1004328649380",
       "role": "user"
     }
