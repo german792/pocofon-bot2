@@ -140,7 +140,8 @@
     "jumpooh21k",
     "potusheni",
     "yasinsholaviieben",
-    "potyshu"
+    "potyshu",
+    "skaoolw"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -1302,6 +1303,14 @@
       "name": "𝕰𝖏 𝕿𝖔𝖑𝖘𝖙𝖎 #HOI4",
       "added_at": 1798023078.165533,
       "added_by": "group_-1004328649380",
+      "role": "user"
+    },
+    "skaoolw": {
+      "user_id": null,
+      "username": "skaoolw",
+      "name": "@skaoolw",
+      "added_at": 1798041883.0498798,
+      "added_by": "@GermanUstinf",
       "role": "user"
     }
   },
