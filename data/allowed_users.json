@@ -142,7 +142,8 @@
     "yasinsholaviieben",
     "potyshu",
     "skaoolw",
-    "artema2k"
+    "artema2k",
+    "hikitik_kiki"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -1320,6 +1321,14 @@
       "username": "arTema2K",
       "name": "@arTema2K",
       "added_at": 1798091651.864372,
+      "added_by": "@GermanUstinf",
+      "role": "user"
+    },
+    "hikitik_kiki": {
+      "user_id": null,
+      "username": "Hikitik_kiki",
+      "name": "@Hikitik_kiki",
+      "added_at": 1798092134.1639986,
       "added_by": "@GermanUstinf",
       "role": "user"
     }
