@@ -141,7 +141,8 @@
     "potusheni",
     "yasinsholaviieben",
     "potyshu",
-    "skaoolw"
+    "skaoolw",
+    "artema2k"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -1310,6 +1311,14 @@
       "username": "skaoolw",
       "name": "@skaoolw",
       "added_at": 1798041883.0498798,
+      "added_by": "@GermanUstinf",
+      "role": "user"
+    },
+    "artema2k": {
+      "user_id": null,
+      "username": "arTema2K",
+      "name": "@arTema2K",
+      "added_at": 1798091651.864372,
       "added_by": "@GermanUstinf",
       "role": "user"
     }
