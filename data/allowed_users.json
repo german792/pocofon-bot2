@@ -143,7 +143,8 @@
     "potyshu",
     "skaoolw",
     "artema2k",
-    "hikitik_kiki"
+    "hikitik_kiki",
+    "stnislav_v"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -238,7 +239,8 @@
     8926423387,
     1893508237,
     8384671591,
-    8649101493
+    8649101493,
+    7414503346
   ],
   "allowed_groups": {
     "-5444101670": {
@@ -1331,6 +1333,14 @@
       "name": "@Hikitik_kiki",
       "added_at": 1798092134.1639986,
       "added_by": "@GermanUstinf",
+      "role": "user"
+    },
+    "stnislav_v": {
+      "user_id": 7414503346,
+      "username": "stnislav_v",
+      "name": "Stanislav",
+      "added_at": 1798105515.582526,
+      "added_by": "group_-1003964049478",
       "role": "user"
     }
   },
