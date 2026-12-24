@@ -237,7 +237,8 @@
     8563305869,
     8926423387,
     1893508237,
-    8384671591
+    8384671591,
+    8649101493
   ],
   "allowed_groups": {
     "-5444101670": {
@@ -1325,7 +1326,7 @@
       "role": "user"
     },
     "hikitik_kiki": {
-      "user_id": null,
+      "user_id": 8649101493,
       "username": "Hikitik_kiki",
       "name": "@Hikitik_kiki",
       "added_at": 1798092134.1639986,
