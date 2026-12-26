@@ -144,7 +144,8 @@
     "skaoolw",
     "artema2k",
     "hikitik_kiki",
-    "stnislav_v"
+    "stnislav_v",
+    "ydkalarp"
   ],
   "allowed_user_ids": [
     7148172629,
@@ -1341,6 +1342,14 @@
       "name": "Stanislav",
       "added_at": 1798105515.582526,
       "added_by": "group_-1003964049478",
+      "role": "user"
+    },
+    "ydkalarp": {
+      "user_id": 8979341868,
+      "username": "YdkaLarp",
+      "name": "Txt27474",
+      "added_at": 1798293697.7658708,
+      "added_by": "group_-1004328649380",
       "role": "user"
     }
   },
